@@ -1,0 +1,11 @@
+# ============================================================================
+# dsh-qqmusic-player 的 bundle patch —— 把 QQ 音乐播放器挂进 DSH 配置树
+# ============================================================================
+# 与 profile 根 cordis.patch.yml 里的 insert 行等价(按 id 定位覆盖, 双写安全):
+#   - name: 'dsh-qqmusic-player' 解析包入口 lib/index.js(宿主半侧)
+#   - package.json 声明了 dsh.client, 模块系统同时提供 /plugins/dsh-qqmusic-player/client.js
+# ============================================================================
+
+- insert:
+    - id: qqmusic-player
+      name: 'dsh-qqmusic-player'
