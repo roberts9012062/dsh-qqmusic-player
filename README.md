@@ -5,6 +5,8 @@ QQ 音乐悬浮播放器插件,为 [DeepSeek Harness](https://github.com/deepsee
 
 已发布 npm: [`dsh-qqmusic-player`](https://www.npmjs.com/package/dsh-qqmusic-player)
 
+![预览截图](assets/screenshot.png)
+
 ## 功能特性
 
 - 🎵 **扫码登录** QQ 音乐(xui.ptlogin2 协议,登录态持久化,重启 DSH 免重新扫码)
@@ -16,6 +18,8 @@ QQ 音乐悬浮播放器插件,为 [DeepSeek Harness](https://github.com/deepsee
 - 🍃 **零依赖零构建**:宿主半 + 浏览器半均为手写纯 JS,无任何第三方运行时依赖
 
 ## 安装
+
+> ⚠️ **安装完成后必须重启 DeepSeek Harness 才生效**(配置树在启动时组合,运行中不会热加载)。
 
 ### 方式一:npx 按包名安装(推荐)
 
@@ -36,8 +40,6 @@ npx @deepseek-ai/dsh plugin --profile web add github:roberts9012062/dsh-qqmusic-
 ```sh
 npx @deepseek-ai/dsh plugin --profile web add ./dsh-qqmusic-player-<版本>.tgz
 ```
-
-> 安装后**重启 DSH** 生效(配置树在启动时组合)。
 
 ## 更新与卸载
 
