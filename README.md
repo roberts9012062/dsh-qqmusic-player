@@ -20,6 +20,12 @@ QQ 音乐悬浮播放器插件,为 [DeepSeek Harness](https://github.com/deepsee
 ## 安装
 
 > ⚠️ **安装完成后必须重启 DeepSeek Harness 才生效**(配置树在启动时组合,运行中不会热加载)。
+>
+> 💡 **若安装输出 `Already up to date` 且 `downloaded 0, added 0`,说明包没装上**:
+> 较新版本的 pnpm 带供应链防护(最短发布年龄策略),会静默跳过刚发布不久的包。
+> 解决:在 profile 目录(`~/.dsh/profiles/web`)手动执行一次
+> `pnpm add dsh-qqmusic-player`,pnpm 会提示将其加入 `minimumReleaseAgeExclude`
+> 白名单并完成安装;数日冷却期过后 `npx` 安装即可直接生效。
 
 ### 方式一:npx 按包名安装(推荐)
 
